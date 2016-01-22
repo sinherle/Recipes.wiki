@@ -54,6 +54,7 @@ The build will place the bootstrap tool in  $HOME/go-linux-s390x-bootstrap .
 To build the Go tool-chain you will need to have successfully built the Go bootstrap tool (see above).
 
 _**NOTE**_: _If you do not have a home directory that is shared (e.g. via NFS) with the AMD64 machine, then deep copy  $HOME/go-linux-s390x-bootstrap  to  $HOME  on the z Systems machine, and clone the source again:_
+	
 	cd $HOME
 	git clone http://github.com/linux-on-ibm-z/go.git
 
