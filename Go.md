@@ -47,7 +47,7 @@ To build the Go bootstrap tool you will need to use an Intel/AMD-based machine r
 		cd $HOME/go/src
 		GOOS=linux GOARCH=s390x ./bootstrap.bash
 		
-	The build will place the bootstrap tool in  $HOME/go-linux-s390x-bootstrap .
+The build will place the bootstrap tool in  $HOME/go-linux-s390x-bootstrap .
 
 
 
