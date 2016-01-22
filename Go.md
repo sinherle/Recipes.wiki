@@ -74,10 +74,10 @@ _**NOTE**_: _If you do not have a home directory that is shared (e.g. via NFS) w
 		cd $HOME/go/src
 		./all.bash
 
-_**NOTE**_: _If most of the tests pass, but not quite all, then the Go tool-chain has probably compiled OK and you can proceed to the next step._
+ _**NOTE**_: _If most of the tests pass, but not quite all, then the Go tool-chain has probably compiled OK and you can proceed to the next step._
 
 
-3.Set up your path to use the new tool-chain. Now you can compile Go programs on Linux on z Systems.
+3. Set up your path to use the new tool-chain. Now you can compile Go programs on Linux on z Systems.
 
 		export PATH=$HOME/go/bin:$PATH
 
