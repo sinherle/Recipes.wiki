@@ -6,7 +6,7 @@ _**NOTE**_: _When following the steps below please use a standard permission use
 
 Building Go for Linux on z Systems is a two-stage process:
 
-* 1.Cross-compile the Go bootstrap tool on an Intel/AMD-based machine running an up-to-date version of Linux
-* 2.Build the Go tool-chain on Linux on z Systems with the bootstrap tool
+ 1.Cross-compile the Go bootstrap tool on an Intel/AMD-based machine running an up-to-date version of Linux
+ 2.Build the Go tool-chain on Linux on z Systems with the bootstrap tool
 
 For more generic information on how the Go bootstrapping process works take a look at this [blog entry] (http://dave.cheney.net/2015/10/16/bootstrapping-go-1-5-on-non-intel-platforms).
