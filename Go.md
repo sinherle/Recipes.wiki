@@ -36,7 +36,7 @@ To build the Go bootstrap tool you will need to use an Intel/AMD-based machine r
 		wget https://storage.googleapis.com/golang/go1.5.2.linux-amd64.tar.gz
 		tar xvfz go1.5.2.linux-amd64.tar.gz
 		
-4.Clone the source code of the z Systems port of Go:
+4. Clone the source code of the z Systems port of Go:
 
 		cd $HOME
 		git clone http://github.com/linux-on-ibm-z/go.git
