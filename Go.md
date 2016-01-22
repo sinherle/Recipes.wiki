@@ -18,11 +18,11 @@ To build the Go bootstrap tool you will need to use an Intel/AMD-based machine r
 
 1.Install the Dependencies
 
-* RHEL 7.0/RHEL 7.1 
+ RHEL 7.0/RHEL 7.1 
 
 		sudo yum install -y git wget tar gcc
 
-* SLES12
+ SLES12
 	
 		sudo zypper install -y git wget tar gcc
 	
@@ -47,7 +47,7 @@ To build the Go bootstrap tool you will need to use an Intel/AMD-based machine r
 		cd $HOME/go/src
 		GOOS=linux GOARCH=s390x ./bootstrap.bash
 		
-The build will place the bootstrap tool in  $HOME/go-linux-s390x-bootstrap .
+	The build will place the bootstrap tool in  $HOME/go-linux-s390x-bootstrap .
 
 
 
