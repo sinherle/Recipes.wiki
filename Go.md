@@ -49,6 +49,38 @@ To build the Go bootstrap tool you will need to use an Intel/AMD-based machine r
 		
 The build will place the bootstrap tool in  $HOME/go-linux-s390x-bootstrap .
 
+# Building the Go tool-chain
+
+To build the Go tool-chain you will need to have successfully built the Go bootstrap tool (see above).
+
+_**NOTE**_: _If you do not have a home directory that is shared (e.g. via NFS) with the AMD64 machine, then deep copy  $HOME/go-linux-s390x-bootstrap  to  $HOME  on the z Systems machine, and clone the source again:_
+	cd $HOME
+	git clone http://github.com/linux-on-ibm-z/go.git
+
+1.Install the Dependencies
+
+ RHEL 7.0/RHEL 7.1 
+
+		sudo yum install -y git gcc
+
+ SLES12
+	
+		sudo zypper install -y git gcc
+	
+2.Build the Go tool-chain on z Systems and run all tests.
+
+		export GOROOT_BOOTSTRAP=$HOME/go-linux-s390x-bootstrap
+		cd $HOME/go/src
+		./all.bash
+
+_**NOTE**_: _If most of the tests pass, but not quite all, then the Go tool-chain has probably compiled OK and you can proceed to the next step._
+
+
+3.Set up your path to use the new tool-chain. Now you can compile Go programs on Linux on z Systems.
+
+		export PATH=$HOME/go/bin:$PATH
+
+
 
 
 	
