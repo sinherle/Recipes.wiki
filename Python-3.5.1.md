@@ -15,10 +15,10 @@ All of the usable dependencies are available on the RHEL 6.5, 7.0 and SLES 11.3,
 4. patch
 5. zlib
 6. zlib-devel
-7. xz
-8. xz-devel
+7. xz-devel
+8. xz
 
-* RHEL7.1
+* RHEL7
 
 		sudo yum install -y gcc gcc-c++ make ncurses patch
 		
