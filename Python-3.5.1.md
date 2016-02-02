@@ -74,5 +74,5 @@ Skipping this step will result in installing Python in default location /usr/loc
 
 
 #### Section 4: References
-1. [Release notes for Python 3.4.3](https://www.python.org/downloads/release/python-351/)
+1. [Release notes for Python 3.5.1](https://www.python.org/downloads/release/python-351/)
 
