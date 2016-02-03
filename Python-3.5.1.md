@@ -9,15 +9,6 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 #### Section 1: Install the Dependencies
 All of the usable dependencies are available on the RHEL 6.5, 7.0 and SLES 11.3, 12.0. In particular,
 
-1. gcc & g++
-2. make
-3. ncurses
-4. patch
-5. zlib
-6. zlib-devel
-7. xz
-8. xz-devel
-
 * RHEL7.1
 
 		sudo yum install -y gcc gcc-c++ make ncurses patch
