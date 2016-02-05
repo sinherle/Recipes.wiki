@@ -1,5 +1,5 @@
 # Building Python 3.5.1
-The following build instructions have been tested with **Python 3.5.1** on **RHEL 6.5, 7.0 and SLES 11.3, 12.0 on IBM z Systems**.
+The following build instructions have been tested with **Python 3.5.1** on **RHEL 6, 7 and SLES 11, 12 on IBM z Systems**.
 
 _**General Notes:**_  
 i) _When following the steps below please use a standard permission user unless otherwise specified._
@@ -7,9 +7,9 @@ i) _When following the steps below please use a standard permission user unless 
 ii) _A directory `/<source_root>/` will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it._
 
 #### Section 1: Install the Dependencies
-All of the usable dependencies are available on the RHEL 6.5, 7.0 and SLES 11.3, 12.0. In particular,
+All of the usable dependencies are available on the RHEL 6, 7 and SLES 11, 12. In particular,
 
-* RHEL7.1
+* RHEL7
 
 		sudo yum install -y gcc gcc-c++ make ncurses patch
 		
