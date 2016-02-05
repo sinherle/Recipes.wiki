@@ -1,6 +1,6 @@
 # Building Redis 3.0.7
 
-The following build instructions have been tested with Redis 3.0.7 release on RHEL7, RHEL6, SLES12 and SLES11 on IBM z Systems.
+The following build instructions have been tested with Redis 3.0.7 release on RHEL7, RHEL6, SLES12, SLES11 and Ubuntu on IBM z Systems.
 
 _**General Notes:**_  
 i) _When following the steps below please use a standard permission user unless otherwise specified._
