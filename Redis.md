@@ -1,6 +1,11 @@
 # Building Redis 3.0.7
 
-The following build instructions have been tested with Redis 3.0.7 release on RHEL7,SLES12 on IBM z Systems.
+The following build instructions have been tested with Redis 3.0.7 release on RHEL7, RHEL6, SLES12 and SLES11 on IBM z Systems.
+
+_**General Notes:**_  
+i) _When following the steps below please use a standard permission user unless otherwise specified._
+
+ii) _A directory `/<source_root>/` will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it._
 
 ### Step 1 : Install the Dependencies
 Following are the build dependencies for Redis.
@@ -8,47 +13,40 @@ Following are the build dependencies for Redis.
 *   gcc
 *   which
 *   tcl
-*   make (RHEL7) or gmake(SLES12)
+*   make 
 *   gcc-c++
-*   git (RHEL7) or git-core(SLES12)
+*   git 
 
 
 **Dependencies Installation Notes:**
 
 **SLES12:**
 
-All the above mentioned dependencies on SLES12 can be installed using below command.
-
-        zypper install packagename
-
-  For Example:
-
-        zypper install gcc
-        zypper install git-core
-
+        sudo zypper install -y gcc gcc-c++ make which git tcl
+        
 **RHEL7**
- All the above mentioned dependencies on SLES12 can be installed using below command.
+ 
+        sudo yum install -y gcc gcc-c++ make which git tcl
+        
+**RHEL6**
+ 
+        sudo yum install -y gcc gcc-c++ make which git tcl
+		
+**SLES11**
 
-        yum install package_name
-
-   For Example:
-
-        yum install gcc-c++
-        yum install make
-
+		sudo zypper install -y gcc gcc-c++ make git tcl
+        
 **Ubuntu**
- All the above mentioned dependencies on Ubuntu can be installed using below command.
 
-        apt-get install package_name
-
-   For Example:
-
-        apt-get install gcc g++ make tcl git 
+        sudo apt-get install -y gcc g++ make tcl git 
       
 ## Step 2 : Clone Redis Git repository
 Clone the Redis git repository and checkout 3.0.7 branch.
 
-        git clone --branch 3.0.7 https://github.com/antirez/redis.git
+		cd /<source_root>/
+        git clone https://github.com/antirez/redis.git
+		cd /<source_root>/redis
+		git checkout 3.0.7
 
 ## Step 3 : Build, Install and Test Redis
 * To avoid build, dependency, compiler and cache related issues it is advisable to use ```make distclean``` rather than ```make``` . Below command builds Redis.
@@ -58,7 +56,7 @@ Clone the Redis git repository and checkout 3.0.7 branch.
 * To test Redis and install it, run the following commands.
 
             make test
-            make install
+            sudo make install
 
 ## Step 4 : Start Redis Server
 By default Redis Server runs on 6379 port. You can run the service in background by using below command.
