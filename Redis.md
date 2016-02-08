@@ -51,7 +51,7 @@ Clone the Redis git repository and checkout 3.0.7 branch.
 ## Step 3 : Build, Install and Test Redis
 * To avoid build, dependency, compiler and cache related issues it is advisable to use ```make distclean``` rather than ```make``` . Below command builds Redis.
 
-            make distclean.
+            make distclean
 
 * To test Redis and install it, run the following commands.
 
