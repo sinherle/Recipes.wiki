@@ -32,9 +32,8 @@ _ii)A directory `/<source_root>/` will be referred to in these instructions, thi
 	sudo zypper install -y  wget tar gcc-c++ make
    
 
-### Section 2: Installing GCC 4.8.4 and Python 2.7.9 (FOR RHEL6 and SLES11 ONLY)
+### Section 2: Installing GCC 4.8.4 (FOR RHEL6 and SLES11 ONLY)
 
-###	1) Steps to Install GCC 4.8.4
 	
 1.  Download Source files  
 		
@@ -70,7 +69,7 @@ _ii)A directory `/<source_root>/` will be referred to in these instructions, thi
 		sudo /sbin/ldconfig
 		
 	
-### 2) Steps to install python 2.7.9
+### Section 3: Installing Python 2.7.9 (FOR RHEL6, SLES11 and SLES12 ONLY)
 1. Download Source files
 		
         cd /<source_root>/
@@ -89,7 +88,7 @@ _ii)A directory `/<source_root>/` will be referred to in these instructions, thi
 		sudo rm -f /usr/bin/python
 		sudo ln -s /usr/local/bin/python /usr/bin/python
 
-### Section 3:  Download Sources
+### Section 4:  Download Sources
 
 1. Download Source files
 
