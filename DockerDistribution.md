@@ -12,13 +12,14 @@ Following are the build dependencies for Distribution.
 
 * git-core (SLES12) or git (RHEL7)
 * Go
+* make
 
 **Dependencies Installation Notes:**   
-*	Git can be installed on SLES12 using the below command.
+*	SLES12
      
             sudo zypper install -y git-core make
 
-*	Git can be installed on RHEL7 using the below command.
+*	RHEL7
 
             sudo yum install -y git make
             
