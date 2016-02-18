@@ -1,6 +1,6 @@
 # Building Redis 3.0.7
 
-The following build instructions have been tested with Redis 3.0.7 release on RHEL7, RHEL6, SLES12, SLES11 and Ubuntu on IBM z Systems.
+The following build instructions have been tested with Redis 3.0.7 release on RHEL7, RHEL6, SLES12 and SLES11 on IBM z Systems.
 
 _**General Notes:**_  
 i) _When following the steps below please use a standard permission user unless otherwise specified._
@@ -36,9 +36,6 @@ Following are the build dependencies for Redis.
 
 		sudo zypper install -y gcc gcc-c++ make git tcl
         
-**Ubuntu**
-
-        sudo apt-get install -y gcc g++ make tcl git 
       
 ## Step 2 : Clone Redis Git repository
 Clone the Redis git repository and checkout 3.0.7 branch.
