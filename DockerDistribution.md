@@ -1,6 +1,6 @@
 # Building Docker Distribution
 
-Docker Distribution 2.2.1 can be built and tested on Linux on z Systems (RHEL 7.1 and SLES 12) by following these instructions.
+Docker Distribution 2.3.0 can be built and tested on Linux on z Systems (RHEL 7.1 and SLES 12) by following these instructions.
 
 _**General Notes:**_  
 i) _When following the steps below please use a standard permission user unless otherwise specified._
@@ -25,14 +25,14 @@ Following are the build dependencies for Distribution.
             
 *	To install Go, please refer to the [Go](https://github.com/linux-on-ibm-z/docs/wiki/Building-Go) recipe.
 
-##### Step 2 : Get the source (checkout v2.2.1 release)
+##### Step 2 : Get the source (checkout v2.3.0 release)
 *	Create a distribution directory and clone the source code there.
 			
 			mkdir -p /<source_root>/src/github.com/docker
 			cd /<source_root>/src/github.com/docker
 			git clone https://github.com/docker/distribution.git
 			cd /<source_root>/src/github.com/docker/distribution
-			git checkout v2.2.1
+			git checkout v2.3.0
             
 ##### Step 3 : Set environment variable
 *	Set DISTRIBUTION_DIR environment variable. 
@@ -56,17 +56,17 @@ Following are the build dependencies for Distribution.
             
 ##### Step 6 : Start the registry 
 
-Docker registry fetches the configuration from cmd/registry/config.yml . 
+Docker registry fetches the configuration from cmd/registry/config.yml. 
 The filesystem location at which docker registry stores the images is by default set as ```/var/lib/registry``` in config.yml.
 *	Copy the config-dev.yml file to config.yml
 
 			cp $DISTRIBUTION_DIR/cmd/registry/config-dev.yml $DISTRIBUTION_DIR/cmd/registry/config.yml
 
-* 	Create directory to store images
+* 	Create directory to store images (if it does not exist)
 
-			mkdir -p /var/lib/registry
+			sudo mkdir -p /var/lib/registry
 			
-*	Use the below command to start docker registry.
+*	Use the below command to start docker registry
 
 			/<source_root>/bin/registry $DISTRIBUTION_DIR/cmd/registry/config.yml
 
