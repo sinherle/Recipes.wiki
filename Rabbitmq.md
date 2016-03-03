@@ -75,7 +75,7 @@ Required build/runtime dependencies:
 			
 			sudo TARGET_DIR=<dir> SBIN_DIR=<dir> MAN_DIR=<dir> make install
 			
-**For example**:
+	For example:
 			
 			sudo TARGET_DIR=/usr/bin SBIN_DIR=/usr/sbin MAN_DIR=/usr/share/man make install
 			
