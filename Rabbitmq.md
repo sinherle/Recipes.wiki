@@ -57,8 +57,30 @@ Required build/runtime dependencies:
 
 			export ANT_HOME=/usr/share/ant
 			export PATH=$PATH:$ERL_TOP/bin:/usr/lib/erlang/lib/erl_interface-3.7.20/bin/:$JAVA_HOME/bin:$ANT_HOME
-						
-##### Step 3: Build, Test and Install the RabbitMQ Server 3.6.0 under the RabbitMQ Umbrella
+			
+##### Step 3: Build, Test and Install the RabbitMQ Server 3.6.0 
+
+* Download the source
+
+			cd /<source_root>/
+			wget https://www.rabbitmq.com/releases/rabbitmq-server/v3.6.0/rabbitmq-server-3.6.0.tar.xz 
+			tar -xvzf rabbitmq-server-3.6.0.tar.xz
+			cd /<source_root>/rabbitmq-server-3.6.0
+			
+* The all target in the Makefile will build and test the server. A non-zero make return value indicates a failure. Unit test results will be output to the console.	
+
+			make all
+			
+* Install the server, by setting the location of the RabbitMQ server binary, command and documentation respectively in the variables - MAN_DIR, TARGET_DIR, SBIN_DIR.
+			
+			sudo TARGET_DIR=<dir> SBIN_DIR=<dir> MAN_DIR=<dir> make install
+			
+			For example:
+			
+			sudo TARGET_DIR=/usr/bin SBIN_DIR=/usr/sbin MAN_DIR=/usr/share/man make install
+			
+
+##### Step 4: Build, Test and Install the RabbitMQ Server 3.6.0 under the RabbitMQ Umbrella
 * Download the umbrella and checkout the rabbitmq_v3_6_0 version
 			
 			cd /<source_root>/
@@ -76,7 +98,6 @@ Required build/runtime dependencies:
 			wget https://www.rabbitmq.com/releases/rabbitmq-server/v3.6.0/rabbitmq-server-3.6.0.tar.xz 
 			tar -xvzf rabbitmq-server-3.6.0.tar.xz
 			
-
 * Build RabbitMQ server
 			
 			mv rabbitmq-server-3.6.0 rabbit
@@ -95,8 +116,6 @@ Required build/runtime dependencies:
 
 * Download the clients for version 3.6.0
 			
-            
-            
 			cd /<source_root>/rabbitmq-public-umbrella/deps/
 			wget https://www.rabbitmq.com/releases/rabbitmq-java-client/v3.6.0/rabbitmq-java-client-3.6.0.tar.gz 
 			wget https://www.rabbitmq.com/releases/rabbitmq-erlang-client/v3.6.0/amqp_client-3.6.0-src.tar.xz 
@@ -114,7 +133,7 @@ Required build/runtime dependencies:
 			make all
 			
 
-##### Step 4: Set up RabbitMQ management UI and start RabbitMQ server
+##### Step 5: Set up RabbitMQ management UI and start RabbitMQ server
 
 * Set environment variable for plugins
 
