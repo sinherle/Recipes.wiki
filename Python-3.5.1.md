@@ -11,19 +11,19 @@ All of the usable dependencies are available on the RHEL 6, 7 and SLES 11, 12. I
 
 * RHEL7
 
-		sudo yum install -y gcc gcc-c++ make ncurses patch
+		sudo yum install -y gcc gcc-c++ make ncurses patch wget tar
 		
 * RHEL6
 
-		sudo yum install -y gcc gcc-c++ make ncurses patch xz xz-devel
+		sudo yum install -y gcc gcc-c++ make ncurses patch xz xz-devel wget tar
 		
 * SLES12
 
-		sudo zypper install -y gcc gcc-c++ make ncurses patch
+		sudo zypper install -y gcc gcc-c++ make ncurses patch wget tar
 		
 * SLES11
 
-		sudo zypper install -y gcc gcc-c++ make ncurses patch zlib zlib-devel
+		sudo zypper install -y gcc gcc-c++ make ncurses patch zlib zlib-devel wget tar
 		
 #### Section 2: Build and Install Python 3.5.1
 1. Get the source.
@@ -32,8 +32,7 @@ All of the usable dependencies are available on the RHEL 6, 7 and SLES 11, 12. I
         wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tar.xz
         tar -xvf Python-3.5.1.tar.xz
 
-2. Configure the build
-Skipping this step will result in installing Python in default location /usr/local.
+2. Configure the build.Skipping this step will result in installing Python in default location /usr/local.
 
          cd /<source_root>/Python-3.5.1
         ./configure --prefix=<build-location> --exec-prefix=<build-location>
@@ -47,7 +46,7 @@ Skipping this step will result in installing Python in default location /usr/loc
 
         make
 
-4. (Optional) Run the functional verification test suites.
+4. ####(Optional) Run the functional verification test suites.
 
         make test
 
@@ -64,6 +63,6 @@ Skipping this step will result in installing Python in default location /usr/loc
          sudo make install
 
 
-#### Section 4: References
+#### Section 3: References
 1. [Release notes for Python 3.5.1](https://www.python.org/downloads/release/python-351/)
 
