@@ -46,7 +46,7 @@ All of the usable dependencies are available on the RHEL 6, 7 and SLES 11, 12. I
 
         make
 
-4. ####(Optional) Run the functional verification test suites.
+4. ####(Optional)#### Run the functional verification test suites.
 
         make test
 
