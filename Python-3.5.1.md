@@ -46,11 +46,13 @@ All of the usable dependencies are available on the RHEL 6, 7 and SLES 11, 12. I
 
         make
 
-4. ####(Optional)#### Run the functional verification test suites.
+4. **(Optional)** Run the functional verification test suites.
 
         make test
 
-5. (Optional) Make verbose test suite.
+**Note**: Some test cases should be excecuted as root user 
+
+5. **(Optional)** Make verbose test suite.
 
          ./python -m test -v test_<suite_name>
 
