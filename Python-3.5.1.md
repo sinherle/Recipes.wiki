@@ -50,7 +50,7 @@ All of the usable dependencies are available on the RHEL 6, 7 and SLES 11, 12. I
 
         make test
 
-**Note**: Some test cases should be excecuted as root user 
+	**Note**: Some test cases should be excecuted as root user 
 
 5. **(Optional)** Make verbose test suite.
 
