@@ -26,11 +26,7 @@ iii) _Where the instructions refer to 'vi' you may, of course, use an editor of 
    sudo zypper install git python-xml
    ```
    
-   UBUNTU
-   ```shell
-   sudo apt-get install git openssl libssh-dev python python-openssl python-setuptools
-   sudo easy_install pip  
-   ```
+   
    
 2. Create a working directory with write permission to use as an installation workspace:
 
