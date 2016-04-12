@@ -46,7 +46,7 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 		./configure --prefix=/usr/local/php --with-config-file-path=/usr/local/php
 		make
 		sudo make install
-		sudo cp /<source_root>/php-5.6.8/php.ini-dist /usr/local/php/php.ini
+		sudo cp /<source_root>/php-5.6.8/php.ini-development /usr/local/php/php.ini
 		export PATH=/usr/local/php/bin:$PATH
 
 		   
