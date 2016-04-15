@@ -9,7 +9,8 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 
 ##### Step 1 : Install the Dependencies
 
-**Dependencies Installation Notes:**  
+**Dependencies Installation Notes:** 
+ 
 *	To install Go, please refer to the [Go](https://github.com/linux-on-ibm-z/docs/wiki/Building-Go) recipe.
 
 *   To install Erlang, please refer to 
@@ -25,7 +26,7 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
      
 		sudo yum install wget tar git gcc-c++ make curl openssl-devel libevent-devel libcurl-devel libicu-devel snappy-devel java-1.7.1-ibm java-1.7.1-ibm-devel ncurses-devel openssl unixODBC unixODBC-devel 
 
-		**Note:-** Check the version of cmake. If the Cmake version is lesser than 2.8.12 then use below steps to build and install higher version of Cmake from source:-
+	**Note:-** Check the version of cmake. If the Cmake version is lesser than 2.8.12 then use below steps to build and install higher version of Cmake from source:-
 		cd /<source_root>/
 		wget https://cmake.org/files/v3.4/cmake-3.4.1.tar.gz
 		tar -xvf cmake-3.4.1.tar.gz
