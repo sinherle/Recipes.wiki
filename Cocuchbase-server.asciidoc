@@ -13,7 +13,8 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 *	To install Go, please refer to the [Go](https://github.com/linux-on-ibm-z/docs/wiki/Building-Go) recipe.
 
 *   To install Erlang, please refer to 
-    [Erlang REHL7](https://github.com/linux-on-ibm-z/docs/wiki/Building-Erlang-on-RHEL7) (RHEL7) recipe. 
+    [Erlang RHEL7](https://github.com/linux-on-ibm-z/docs/wiki/Building-Erlang-on-RHEL7) (RHEL7) recipe. 
+	
 	[Erlang SLES12](https://github.com/linux-on-ibm-z/docs/wiki/Building-Erlang-on-SLES12) (SLES12) recipe.     
 	
 *   To install V8 libraries, please refer to the [V8](https://github.com/linux-on-ibm-z/docs/wiki/Building-V8-libraries) recipe.
