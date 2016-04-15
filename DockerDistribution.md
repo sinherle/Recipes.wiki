@@ -65,6 +65,7 @@ The filesystem location at which docker registry stores the images is by default
 * 	Create directory to store images (if it does not exist)
 
 			sudo mkdir -p /var/lib/registry
+			sudo chown <user> /var/lib/registry
 			
 *	Use the below command to start docker registry
 
