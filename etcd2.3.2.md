@@ -1,6 +1,6 @@
 # Building etcd
 
-etcd v2.3.2 has been successfully built and tested for Linux on z Systems. The following instructions can be used for RHEL 7.1 and SLES 12.  
+etcd v2.3.2 has been successfully built and tested for Linux on z Systems. The following instructions can be used for RHEL 7.1 , SLES 12 and UBUNTU 16.04.
 
 _**General Notes:**_ 	 
 i) _When following the steps below please use a standard permission user unless otherwise specified._
@@ -14,6 +14,11 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 ### Building etcd
 1. Install the build dependencies
 
+    For UBUNTU 16.04
+    ```shell
+    sudo apt-get update
+    sudo apt-get install wget golang curl
+    ```
     For RHEL7
     ```shell
     sudo yum install curl wget tar 
@@ -147,7 +152,21 @@ func TestWaitTime(t *testing.T) {
 
   ```
  If the testcase is still failing try to increase the value from 100 to higher value(200,300,500).
+ 
+  _iii) If `fileutil` test case is observed failing due to `TestPurgeFileHoldingLock` or `TestPurgeFile` error , try to increase the timeout as follow_
 
+    Update testcase purge_test.go in file  `./pkg/fileutil/purge_test.go` in function `TestPurgeFile` and ` TestPurgeFileHoldingLock` at line no 52, 67, 116 and 147 to 
+	
+    ```
+	time.Sleep(5000 * time.Millisecond)
+    ```
+  instead of
+  
+  ```
+	time.Sleep(10 * time.Millisecond)	
+  ``` 
+  
+  If the testcase is still failing try to increase the value even higher.
 8. Test etcd
 
   First start a single-member cluster of etcd:
