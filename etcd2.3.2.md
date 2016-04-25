@@ -22,11 +22,11 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
     ```
     For RHEL7
     ```shell
-    sudo yum install curl
+    sudo yum install curl wget tar 
     ```
     For SLES12
     ```shell
-    sudo zypper install curl
+    sudo zypper install curl wget tar 
     
     ```
 2. Get etcd v2.3.2 source code from github
