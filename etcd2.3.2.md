@@ -159,19 +159,12 @@ func TestWaitTime(t *testing.T) {
     Update testcase purge_test.go in file  `./pkg/fileutil/purge_test.go` in function `TestPurgeFile` and ` TestPurgeFileHoldingLock` at line no 52, 67, 116 and 147 to 
 	
     ```
- 
 	time.Sleep(5000 * time.Millisecond)
-	
-	
-	
     ```
   instead of
   
   ```
-
-	time.Sleep(10 * time.Millisecond)
-	
-	
+	time.Sleep(10 * time.Millisecond)	
   ``` 
   
   If the testcase is still failing try to incease the value even higher.
