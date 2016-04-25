@@ -91,7 +91,7 @@ fi
 
  _i) Testcase failures are intermittent and are expected to pass on multiple run._
 
- _ii) If `wait_time_test.go` is observed failing with error `cannot receive from ch as expected` , try to increase the timeout as follow_
+ _ii) If `wait_time_test.go` or is observed failing with error `cannot receive from ch as expected` , try to increase the timeout as follow_
 
     Update testcase TestWaitTime in file  `./pkg/wait/wait_time_test.go` to
     ```
@@ -151,8 +151,21 @@ func TestWaitTime(t *testing.T) {
         }
 }
 
+ _iii) If `fileutil` test case is observed failing due to `TestPurgeFileHoldingLock` or `TestPurgeFile` error , try to increase the timeout as follow_
+
+    Update testcase purge_test.go in file  `./pkg/fileutil/purge_test.go` in function `TestPurgeFile` and ` TestPurgeFileHoldingLock` at line no 52, 67, 116 and 147 to 
+	
+    ```
+     time.Sleep(5000 * time.Millisecond)
+    ```
+  instead of
   ```
- If the testcase is still failing try to incease the value from 100 to higher value(200,300,500).
+     time.Sleep(10 * time.Millisecond)
+  ```
+    
+ If the testcase is still failing try to increase the value.
+ 
+ 
 8. Test etcd
 
   First start a single-member cluster of etcd:
