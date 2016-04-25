@@ -152,11 +152,13 @@ func TestWaitTime(t *testing.T) {
 }
 
   ```
- If the testcase is still failing try to incease the value from 100 to higher value(200,300,500).
+ If the testcase is still failing try to increase the value from 100 to higher value(200,300,500).
  
   _iii) If `fileutil` test case is observed failing due to `TestPurgeFileHoldingLock` or `TestPurgeFile` error , try to increase the timeout as follow_
+  
 
     Update testcase purge_test.go in file  `./pkg/fileutil/purge_test.go` in function `TestPurgeFile` and ` TestPurgeFileHoldingLock` at line no 52, 67, 116 and 147 to 
+	
 	
     ```
 	time.Sleep(5000 * time.Millisecond)
@@ -167,7 +169,9 @@ func TestWaitTime(t *testing.T) {
 	time.Sleep(10 * time.Millisecond)	
   ``` 
   
-  If the testcase is still failing try to incease the value even higher.
+  
+  If the testcase is still failing try to increase the value even higher.
+  
 8. Test etcd
 
   First start a single-member cluster of etcd:
