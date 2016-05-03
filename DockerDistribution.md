@@ -1,6 +1,6 @@
 # Building Docker Distribution
 
-Docker Distribution 2.3.0 can be built and tested on Linux on z Systems (RHEL 7.1 and SLES 12) by following these instructions.
+Docker Distribution 2.4.0 can be built and tested on Linux on z Systems (RHEL 7.1, SLES 12 and Ubuntu 16.04) by following these instructions.
 
 _**General Notes:**_  
 i) _When following the steps below please use a standard permission user unless otherwise specified._
@@ -10,20 +10,24 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 ##### Step 1 : Install the Dependencies
 Following are the build dependencies for Distribution. 
 
-* git-core (SLES12) or git (RHEL7)
+* git-core (SLES 12) or git (RHEL 7.1, Ubuntu 16.04)
 * Go
 * make
 
 **Dependencies Installation Notes:**   
-*	SLES12
+*	SLES 12
      
             sudo zypper install -y git-core make
 
-*	RHEL7
+*	RHEL 7
 
             sudo yum install -y git make
+
+*	Ubuntu 16.04
+
+            sudo apt-get install -y git make golang
             
-*	To install Go, please refer to the [Go](https://github.com/linux-on-ibm-z/docs/wiki/Building-Go) recipe.
+*	For RHEL7, SLES12: To install Go, please refer to the [Go](https://github.com/linux-on-ibm-z/docs/wiki/Building-Go) recipe.
 
 ##### Step 2 : Get the source (checkout v2.3.0 release)
 *	Create a distribution directory and clone the source code there.
@@ -32,7 +36,7 @@ Following are the build dependencies for Distribution.
 			cd /<source_root>/src/github.com/docker
 			git clone https://github.com/docker/distribution.git
 			cd /<source_root>/src/github.com/docker/distribution
-			git checkout v2.3.0
+			git checkout v2.4.0
             
 ##### Step 3 : Set environment variable
 *	Set DISTRIBUTION_DIR environment variable. 
@@ -69,7 +73,7 @@ The filesystem location at which docker registry stores the images is by default
 			
 *	Use the below command to start docker registry
 
-			/<source_root>/bin/registry $DISTRIBUTION_DIR/cmd/registry/config.yml
+			/<source_root>/bin/registry serve $DISTRIBUTION_DIR/cmd/registry/config.yml
 
 
 
