@@ -29,7 +29,7 @@ Following are the build dependencies for Distribution.
             
 *	For RHEL7, SLES12: To install Go, please refer to the [Go](https://github.com/linux-on-ibm-z/docs/wiki/Building-Go) recipe.
 
-##### Step 2 : Get the source (checkout v2.3.0 release)
+##### Step 2 : Get the source (checkout v2.4.0 release)
 *	Create a distribution directory and clone the source code there.
 			
 			mkdir -p /<source_root>/src/github.com/docker
