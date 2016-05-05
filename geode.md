@@ -57,6 +57,7 @@ For Ubuntu 16.04:
 ### Step 3: Build and install Apache Geode
   1. Get the source
      ```
+	 
 		cd /<source_root>/
 		git clone https://github.com/apache/incubator-geode.git
 		cd /<source_root>/incubator-geode/
