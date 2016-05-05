@@ -12,19 +12,19 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 For RHEL7.1:
 
   ```
-     sudo yum install -y git which java-1.8.0-openjdk.s390x java-1.8.0-openjdk-devel.s390x
+  sudo yum install -y git which java-1.8.0-openjdk.s390x java-1.8.0-openjdk-devel.s390x
 ```       
             
 For SLES12-SP1:
 
   ```    
-     sudo zypper install -y git which java-1_8_0-openjdk java-1_8_0-openjdk-devel
+  sudo zypper install -y git which java-1_8_0-openjdk java-1_8_0-openjdk-devel
 ```
 
 For Ubuntu 16.04:  
 
   ```
-     sudo apt-get install -y git openjdk-8-jdk
+  sudo apt-get install -y git openjdk-8-jdk
 ```
 
 ### Step 2: Set Environment Variables
@@ -57,32 +57,34 @@ For Ubuntu 16.04:
 ### Step 3: Build and install Apache Geode
   1. Get the source
      ```
-      git clone https://github.com/apache/incubator-geode.git
-		cd incubator-geode
+	 
+		cd /<source_root>/
+		git clone https://github.com/apache/incubator-geode.git
+		cd /<source_root>/incubator-geode/
 		git checkout rel/v1.0.0-incubating.M1
     ```
   2. Change gemfire-core/build.gradle to include snappy-java-1.1.2.jar:
 
     ```
-      vi gemfire-core/build.gradle
+		vi /<source_root>/incubator-geode/gemfire-core/build.gradle
     ```
     In the dependencies section, change the snappy-java entry as follows:
 
     ```
-    dependencies {
-    ....
-        compile 'org.xerial.snappy:snappy-java:1.1.2'
-    }
+		dependencies {
+		....
+			compile 'org.xerial.snappy:snappy-java:1.1.2'
+		}
     ``` 
  
   3. Build Apache Geode source without test cases  
     ```
-    ./gradlew build installDist -x test
+		./gradlew build installDist -x test
   ```
 
   4. Run test cases(Optional)  
     ```
-   ./gradlew test
+		./gradlew test
   ```
    Above command may result into few test case failures related to Snappy java compression on s390x architecture. Those can be ignored.  
 
