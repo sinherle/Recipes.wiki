@@ -57,9 +57,11 @@ For Ubuntu 16.04:
 ### Step 3: Build and install Apache Geode
   1. Get the source
      ```
+	 
 		git clone https://github.com/apache/incubator-geode.git
 		cd incubator-geode
 		git checkout rel/v1.0.0-incubating.M1
+		
     ```
   2. Change gemfire-core/build.gradle to include snappy-java-1.1.2.jar:
 
