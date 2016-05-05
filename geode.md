@@ -66,25 +66,25 @@ For Ubuntu 16.04:
   2. Change gemfire-core/build.gradle to include snappy-java-1.1.2.jar:
 
     ```
-      vi /<source_root>/incubator-geode/gemfire-core/build.gradle
+		vi /<source_root>/incubator-geode/gemfire-core/build.gradle
     ```
     In the dependencies section, change the snappy-java entry as follows:
 
     ```
-    dependencies {
-    ....
-        compile 'org.xerial.snappy:snappy-java:1.1.2'
-    }
+		dependencies {
+		....
+			compile 'org.xerial.snappy:snappy-java:1.1.2'
+		}
     ``` 
  
   3. Build Apache Geode source without test cases  
     ```
-    ./gradlew build installDist -x test
+		./gradlew build installDist -x test
   ```
 
   4. Run test cases(Optional)  
     ```
-   ./gradlew test
+		./gradlew test
   ```
    Above command may result into few test case failures related to Snappy java compression on s390x architecture. Those can be ignored.  
 
