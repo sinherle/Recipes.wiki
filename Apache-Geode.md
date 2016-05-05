@@ -12,19 +12,19 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 For RHEL7.1:
 
   ```
-  sudo yum install -y git which java-1.8.0-openjdk.s390x java-1.8.0-openjdk-devel.s390x
+     sudo yum install -y git which java-1.8.0-openjdk.s390x java-1.8.0-openjdk-devel.s390x
 ```       
             
 For SLES12-SP1:
 
   ```    
-  sudo zypper install -y git which java-1_8_0-openjdk java-1_8_0-openjdk-devel
+     sudo zypper install -y git which java-1_8_0-openjdk java-1_8_0-openjdk-devel
 ```
 
 For Ubuntu 16.04:  
 
   ```
-  sudo apt-get install -y git openjdk-8-jdk
+     sudo apt-get install -y git openjdk-8-jdk
 ```
 
 ### Step 2: Set Environment Variables
