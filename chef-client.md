@@ -40,9 +40,9 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 
     ```
     cd /<source_root>/
-    wget ftp://openssl.org/source/openssl-1.0.2g.tar.gz
-    tar zxf openssl-1.0.2g.tar.gz
-    cd openssl-1.0.2g
+    wget ftp://openssl.org/source/openssl-1.0.2h.tar.gz
+    tar zxf openssl-1.0.2h.tar.gz
+    cd openssl-1.0.2h
     ./config --prefix=/usr --openssldir=/etc/ssl --libdir=lib shared zlib-dynamic
     make
     sudo make install
@@ -60,7 +60,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 	
   For SLES 11
   ```
-  ./configure LDFLAGS='-L/<source_root>/openssl-1.0.2g' --with-openssl-include=/<source_root>/openssl-1.0.2g/include --with-openssl-dir=/usr/
+  ./configure LDFLAGS='-L/<source_root>/openssl-1.0.2h' --with-openssl-include=/<source_root>/openssl-1.0.2h/include --with-openssl-dir=/usr/
   ```
 	  
   For RHEL 6.6, RHEL 7.1, SLES12 and  UBUNTU 16.04
