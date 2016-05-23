@@ -60,8 +60,7 @@ Following are the build dependencies for Jenkins:
 	
 			
 			
-   Comment the nodejs plugin download and installation part in `/<source_root>/jenkins/war/pom.xml` file for jenkins war to build succesfully.
-   Before `<profile>` xml tag to the end of file before `</profiles>` xml tag as follows.
+   Comment out the nodejs plugin download and installation section in `/<source_root>/jenkins/war/pom.xml` file  as follows for jenkins war to build succesfully.
 			
 			
 				
