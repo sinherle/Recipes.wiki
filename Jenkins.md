@@ -74,12 +74,12 @@ Following are the build dependencies for Jenkins:
 			</project>
    
    
-    * Build the source
+   Build the source
 	
 			cd /<source_root>/jenkins
 			mvn clean install -pl war -am -DskipTests 
 			
-    _**Note:**_  To install nodejs plugin manually -
+*  To install nodejs plugin manually [optional]
 	
 	For RHEL7/RHEL6
 	
