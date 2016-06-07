@@ -3,9 +3,8 @@
 <!---DISTRO:RHEL 7.2:2.3--->
 
 # Building Neo4j
-Neo4j is available on Ubuntu 16.04. Should you require a different version from those listed below you will need to build it.
 
-*    Ubuntu 16.04 has `3.0`
+The instructions provided below specify the steps to build Neo4j 2.3 on Linux on the IBM z Systems for RHEL 7, SLES 12 and Ubuntu 16.04.
 
 _**General Notes:**_ 	 
 i) When following the steps below, please use a standard permission user unless otherwise specified.
