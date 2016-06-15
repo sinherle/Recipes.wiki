@@ -28,7 +28,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	
 	Ubuntu 16.04
 	```
-	sudo apt-get install java-1.8.0-ibm java-1.8.0-ibm-devel git gcc g++ make openjdk-8-jdk graphviz maven rpm git unzip bzip2 nodejs nodejs-legacy npm devscripts debhelper 
+	sudo apt-get install git gcc g++ make openjdk-8-jdk graphviz maven rpm git unzip bzip2 nodejs nodejs-legacy npm devscripts debhelper 
 	```
 
  2.  Download and Install Node.js (Only for RHEL 7.2 and SLES 12.1)
@@ -80,7 +80,7 @@ export JAVA_OPTS="-Xms128m -Xmx512m"
       For UBUNTU 16.04
 	```
 export MAVEN_OPTS="-Xmx1024m -XX:MaxPermSize=512m"
-export JAVA_HOME=/etc/alternatives/java_sdk_1.8.0_ibm
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-s390x
 export PATH=$JAVA_HOME/bin:$PATH 
 export JVM_ARGS="-Xms1024m -Xmx1024m"
 export JAVA_OPTS="-Xms128m -Xmx512m"
