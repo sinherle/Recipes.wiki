@@ -28,7 +28,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	
 	Ubuntu 16.04
 	```
-	sudo apt-get install git gcc g++ make openjdk-8-jdk graphviz maven rpm git unzip bzip2 nodejs nodejs-legacy npm devscripts debhelper 
+	sudo apt-get install git gcc g++ make openjdk-8-jdk graphviz maven rpm unzip bzip2 nodejs nodejs-legacy npm devscripts debhelper 
 	```
 
  2.  Download and Install Node.js (Only for RHEL 7.2 and SLES 12.1)
