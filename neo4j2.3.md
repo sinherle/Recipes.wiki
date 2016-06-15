@@ -95,16 +95,8 @@ export JAVA_OPTS="-Xms128m -Xmx512m"
     cd <source_root>/neo4j-2.3
     ```
 
- 7.  Ignore testcases that fail persistently
-		
-    ```
-    sed -i '26i import org.junit.Ignore;'  community/kernel/src/test/java/org/neo4j/helpers/HostnamePortTest.java
-    sed -i '488i @Ignore'  community/kernel/src/test/java/org/neo4j/helpers/HostnamePortTest.java
-    sed -i '50i @Ignore'  community/kernel/src/test/java/org/neo4j/qa/tooling/DumpProcessInformationTest.java
-    sed -i '22i import org.junit.Ignore;'  community/kernel/src/test/java/org/neo4j/qa/tooling/DumpProcessInformationTest.java
-    ```
-	 
- 8.	Build the source 
+  
+ 7.	Build the source 
  
      To build individual jar files and execute test cases run the following command
     ```
@@ -116,14 +108,14 @@ export JAVA_OPTS="-Xms128m -Xmx512m"
     mvn clean install -DskipBrowser -DskipTests -fn
     ```
 	 
- 9. Running Neo4j
+ 8. Running Neo4j
 	
     ```
     cd <source_root>/neo4j-2.3/community/server
     mvn clean compile exec:java
     ```
 
- 10. **Additional Notes**
+ 9. **Additional Notes**
 	
 	i) If build fails due to the error "Too many open files" try increasing the limit for number of open files.
     ```
