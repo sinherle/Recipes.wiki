@@ -23,7 +23,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 
 	  SLES 12.1
     ```
-    sudo zypper install git gcc-c++ make graphviz rpm wget tar unzip bzip2 java-1.8.0-ibm java-1.8.0-ibm-devel
+    sudo zypper install git gcc-c++ make graphviz rpm wget tar unzip bzip2 java-1_8_0-openjdk-devel
     ```	 
 	
 	Ubuntu 16.04
