@@ -4,7 +4,7 @@
 
 # Building Neo4j
 
-The instructions provided below specify the steps to build Neo4j 2.3 on Linux on the IBM z Systems for RHEL 7, SLES 12 and Ubuntu 16.04.
+The instructions provided below specify the steps to build Neo4j 2.3 on Linux on the IBM z Systems for RHEL 7.2, SLES 12 SP1 and Ubuntu 16.04.
 
 _**General Notes:**_ 	 
 i) When following the steps below, please use a standard permission user unless otherwise specified.
@@ -24,7 +24,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
      sudo yum install git gcc-c++ make java-1.8.0-openjdk-devel.s390x wget tar graphviz maven rpm git unzip bzip2
      ```
 
-	  SLES 12.1
+	  SLES 12 SP1
 
        With IBM JDK
 	 ```
@@ -50,7 +50,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	 sudo apt-get install wget git gcc g++ make openjdk-8-jdk graphviz maven rpm unzip bzip2 nodejs nodejs-legacy npm devscripts debhelper 
 	 ```
 	 
- 2.  Download and Install Node.js (Only for RHEL 7.1 and SLES 12.1)
+ 2.  Download and Install Node.js (Only for RHEL 7.2 and SLES 12 SP1)
  
 	 ```
 	 cd <source_root> 
@@ -61,13 +61,13 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	 sudo make install
 	 ```
 	
- 3.  Install grunt-cli (Only for SLES 12.1)
+ 3.  Install grunt-cli (Only for SLES SP1)
  
 	 ```
 	 sudo /usr/local/bin/npm install -g grunt-cli
 	 ```
 	 
- 4.  Download maven binary executable (Only for SLES 12.1)
+ 4.  Download maven binary executable (Only for SLES 12 SP 1)
  
 	 ```
 	 cd <source_root> 
