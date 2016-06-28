@@ -19,7 +19,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
      ```
      sudo yum install git gcc-c++ make java-1.8.0-ibm java-1.8.0-ibm-devel graphviz maven rpm git unzip bzip2 wget
      ```
-     With Open JDK
+     With OpenJDK
      ```
      sudo yum install git gcc-c++ make java-1.8.0-openjdk-devel.s390x wget tar graphviz maven rpm git unzip bzip2
      ```
@@ -30,7 +30,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	 ```
 	 sudo zypper install java-1.8.0-ibm java-1.8.0-ibm-devel  git gcc-c++ make graphviz rpm wget tar unzip bzip2
 	 ```	 
-       With Open JDK 
+       With OpenJDK 
 	 ```
 	 sudo zypper install git gcc-c++ make graphviz rpm wget tar unzip bzip2 java-1_8_0-openjdk-devel
 	 ```		 
@@ -45,7 +45,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	 sudo apt-get install git gcc g++ make graphviz rpm wget maven tar unzip bzip2 npm nodejs nodejs-legacy devscripts debhelper rpm openjdk-8-jdk-headless
 	 ```
      
-	 With Open JDK 
+	 With OpenJDK 
 	 ```
 	 sudo apt-get install wget git gcc g++ make openjdk-8-jdk graphviz maven rpm unzip bzip2 nodejs nodejs-legacy npm devscripts debhelper 
 	 ```
@@ -67,7 +67,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	 sudo /usr/local/bin/npm install -g grunt-cli
 	 ```
 	 
- 4.  Download maven binary executable (Only for SLES 12 SP 1)
+ 4.  Download maven binary executable (Only for SLES 12 SP1)
  
 	 ```
 	 cd <source_root> 
@@ -113,7 +113,7 @@ export JAVA_OPTS="-Xms128m -Xmx512m"
 	 export JVM_ARGS="-Xms1024m -Xmx1024m"
 	 export PATH=$JAVA_HOME/bin:$PATH
 	 ```
- For UBUNTU 16.04 (Using Open JDK)
+ For UBUNTU 16.04 (Using OpenJDK)
 	```
 export MAVEN_OPTS="-Xmx1024m -XX:MaxPermSize=512m"
 export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-s390x
