@@ -36,14 +36,20 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	 ```		 
 	 Ubuntu 16.04
 	 
+	 With IBM JDK
+	 
 	 Install IBM Java 8
 	 Download IBM Java 8 sdk binary from [IBM Java 8](http://www.ibm.com/developerworks/java/jdk/linux/download.html) and follow the instructions as per given in the link
-	 
 	 
 	 ```
 	 sudo apt-get install git gcc g++ make graphviz rpm wget maven tar unzip bzip2 npm nodejs nodejs-legacy devscripts debhelper rpm openjdk-8-jdk-headless
 	 ```
-
+     
+	 With Open JDK 
+	 ```
+	 sudo apt-get install wget git gcc g++ make openjdk-8-jdk graphviz maven rpm unzip bzip2 nodejs nodejs-legacy npm devscripts debhelper 
+	 ```
+	 
  2.  Download and Install Node.js (Only for RHEL 7.1 and SLES 12.1)
  
 	 ```
