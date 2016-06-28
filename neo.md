@@ -76,7 +76,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	 export PATH=<source_root>/apache-maven-3.0.5/bin:$PATH
 	 ```
 	
- 5.  Set Enviroment variables
+ 5.  Set Environment variables
  
  
 	For RHEL 7.2 and SLES 12 SP1 (Using IBM JDK)
