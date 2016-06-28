@@ -94,7 +94,7 @@ export JVM_ARGS="-Xms1024m -Xmx1024m"
 export JAVA_OPTS="-Xms128m -Xmx512m"
 
 	```
-      For RHEL7 (Using OpenJDK)
+      For RHEL7.2 (Using OpenJDK)
 	```
 export MAVEN_OPTS="-Xmx1024m -XX:MaxPermSize=512m"
 export JAVA_HOME=/usr/lib/jvm/java
