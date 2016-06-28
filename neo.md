@@ -61,7 +61,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
 	 sudo make install
 	 ```
 	
- 3.  Install grunt-cli (Only for SLES SP1)
+ 3.  Install grunt-cli (Only for SLES 12 SP1)
  
 	 ```
 	 sudo /usr/local/bin/npm install -g grunt-cli
