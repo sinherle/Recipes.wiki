@@ -79,7 +79,7 @@ ii) A directory `/<source_root>/` will be referred to in these instructions, thi
  5.  Set Enviroment variables
  
  
-	For RHEL 7.1 and SLES 12.1 (Using IBM JDK)
+	For RHEL 7.2 and SLES 12 SP1 (Using IBM JDK)
       ```
      export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"
 	 export JAVA_HOME=/etc/alternatives/java_sdk_1.8.0_ibm
@@ -130,7 +130,7 @@ export JAVA_OPTS="-Xms128m -Xmx512m"
 	 unzip 2.3.zip
 	 cd <source_root>/neo4j-2.3
      ```
- 7.  Ignore testcases that fail persistently(Only for RHEL 7.1 and SLES 12.1)
+ 7.  Ignore testcases that fail persistently(Only for RHEL 7.2 and SLES 12 SP1)
 		
 	```
 	 sed -i '26i import org.junit.Ignore;'  community/kernel/src/test/java/org/neo4j/helpers/HostnamePortTest.java
