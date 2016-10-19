@@ -21,7 +21,7 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
 ```
     cd /<source_root>/
     wget https://hisham.hm/htop/releases/2.0.2/htop-2.0.2.tar.gz
-    tar zxf htop-2.0.2.tar.gz
+    tar xvzf htop-2.0.2.tar.gz
     cd htop-2.0.2
 ```
 ### 3. Configure and build htop-2.0.2
@@ -39,7 +39,4 @@ _ii) A directory `/<source_root>/` will be referred to in these instructions, th
     sudo  make install
 ```
 
-### 6. Verify that htop is available
-```
-    htop -v 
-```
+
